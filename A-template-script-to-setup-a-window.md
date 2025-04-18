@@ -1,4 +1,4 @@
-`   
+    `   
     from data.modules.log import LOG
     from data.modules.constants import *
     from data.modules.ui.ui_element import UIM
@@ -19,4 +19,4 @@
     if __name__ == "__main__":
         APP = App()
         APP.run()
-`
+    `

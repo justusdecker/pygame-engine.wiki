@@ -3,9 +3,6 @@
 * bitarray
 * numpy
 
-
-# For Videorendering you need:
+# For Videorendering:
 * ffmpeg on your computer & the user computer installed
 * moviepy
-
-# F

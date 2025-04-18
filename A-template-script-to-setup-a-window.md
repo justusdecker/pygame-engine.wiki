@@ -2,10 +2,9 @@
 from data.modules.constants import *
 from data.modules.ui.ui_element import UIM
 from data.modules.app import Application
+LOG.tobash = False`
 
-LOG.tobash = False
-
-class App(Application):
+`class App(Application):
     def __init__(self): super().__init__()
         
     def run(self):
@@ -15,8 +14,8 @@ class App(Application):
             self.window.surface.fill((0,0,0))
             UIM.render_queue(self)
             self.update()
-            GLOBAL_DELTA_TIME.after()
+            GLOBAL_DELTA_TIME.after()`
 
-if __name__ == "__main__":
+`if __name__ == "__main__":
     APP = App()
     APP.run()`

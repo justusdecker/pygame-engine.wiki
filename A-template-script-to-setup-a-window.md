@@ -1,4 +1,5 @@
-`    from data.modules.log import LOG
+`   
+    from data.modules.log import LOG
     from data.modules.constants import *
     from data.modules.ui.ui_element import UIM
     from data.modules.app import Application

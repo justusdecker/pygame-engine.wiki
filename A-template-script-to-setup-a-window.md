@@ -5,7 +5,8 @@ from data.modules.app import Application
 LOG.tobash = False`
 
 `class App(Application):
-    def __init__(self): super().__init__()
+    def __init__(self): 
+        super().__init__()
         
     def run(self):
         while self.is_running:

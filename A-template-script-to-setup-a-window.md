@@ -3,9 +3,7 @@
     from data.modules.ui.ui_element import UIM
     from data.modules.app import Application
     LOG.tobash = False
-`
-
-`    class App(Application):
+    class App(Application):
         def __init__(self): 
             super().__init__()
         
@@ -17,9 +15,7 @@
                 UIM.render_queue(self)
                 self.update()
                 GLOBAL_DELTA_TIME.after()
-`
-
-`    if __name__ == "__main__":
+    if __name__ == "__main__":
         APP = App()
         APP.run()
 `
